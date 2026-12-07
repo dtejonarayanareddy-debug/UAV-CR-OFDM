@@ -1,0 +1,129 @@
+{
+  "threshold_lambda": 1.1630905749222007,
+  "true_PU_count": 13,
+  "detected_occupied_count": 14,
+  "missed_PU": [],
+  "false_alarms": [
+    13
+  ],
+  "occupied_used_for_allocation": 14,
+  "free_count": 18,
+  "free_indices_1idx": [
+    1,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32
+  ],
+  "Communication_indices_1idx": [
+    1,
+    15,
+    16,
+    18,
+    26,
+    29
+  ],
+  "Communication_count": 6,
+  "Communication_M_range": [
+    0.5759761187294582,
+    0.7758909587108125
+  ],
+  "Sensing_indices_1idx": [
+    5,
+    17,
+    25,
+    28,
+    30,
+    32
+  ],
+  "Sensing_count": 6,
+  "Sensing_M_range": [
+    0.2778729145460218,
+    0.5418049351969274
+  ],
+  "Joint ISAC_indices_1idx": [
+    6,
+    8,
+    9,
+    10,
+    11,
+    27
+  ],
+  "Joint ISAC_count": 6,
+  "Joint ISAC_M_range": [
+    0.06322480254547169,
+    0.23139225525349222
+  ],
+  "BER_vs_SNR": {
+    "0": 0.18585069444444444,
+    "2": 0.1342326388888889,
+    "4": 0.0910138888888889,
+    "6": 0.056190972222222225,
+    "8": 0.03205555555555555,
+    "10": 0.016496527777777777,
+    "12": 0.008635416666666666,
+    "14": 0.0047083333333333335,
+    "16": 0.0024930555555555556,
+    "18": 0.0016354166666666667,
+    "20": 0.0008576388888888889
+  },
+  "BER_at_12dB": 0.008635416666666666,
+  "BER_sweep_K_used": 3.333333333333333,
+  "SNR_axis_is_EbN0": false,
+  "altitude_sweep_path_loss_exponent": 2.0,
+  "optimal_altitude_m": 50.0,
+  "min_BER_vs_altitude": 0.02090625,
+  "Pd_Pfa_table": {
+    "-10": [
+      0.3165,
+      0.0945
+    ],
+    "-5": [
+      0.8075,
+      0.1
+    ],
+    "0": [
+      0.9995,
+      0.105
+    ],
+    "5": [
+      1.0,
+      0.095
+    ],
+    "10": [
+      1.0,
+      0.1045
+    ],
+    "15": [
+      1.0,
+      0.102
+    ],
+    "20": [
+      1.0,
+      0.1165
+    ]
+  },
+  "mean_Pfa": 0.10109016393442624,
+  "SNR_for_Pd_0.9_dB": -4.051020408163264,
+  "ML_accuracy": {
+    "Random Forest": 0.8315789473684211,
+    "SVM (RBF)": 0.8456140350877193,
+    "MLP": 0.8421052631578947,
+    "Gradient Boosting": 0.8377192982456141
+  },
+  "ML_samples": 5700,
+  "ML_note": "labels are rank-based on M and M is a feature -> accuracy is inflated by leakage"
+}
